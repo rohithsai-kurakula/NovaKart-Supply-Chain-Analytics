@@ -1,0 +1,7 @@
+warehouse_id,warehouse_name,city,region,warehouse_capacity,warehouse_type
+WH-DEL1,Delhi Hub,Delhi,North,500000,Regional Hub
+WH-BLR1,Bengaluru Hub,Bengaluru,South,400000,Regional Hub
+WH-CCU1,Kolkata Hub,Kolkata,East,300000,Regional Hub
+WH-BOM1,Mumbai Hub,Mumbai,West,450000,Regional Hub
+WH-IXD1,Indore Hub,Indore,Central,250000,Regional Hub
+WH-GAU1,Guwahati Hub,Guwahati,Northeast,150000,Fulfillment Center

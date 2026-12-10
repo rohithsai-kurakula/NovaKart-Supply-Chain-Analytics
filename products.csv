@@ -1,0 +1,501 @@
+product_id,product_name,category,subcategory,brand,supplier_id,unit_cost,selling_price,product_launch_date,product_status
+PROD-001,Aura Audio Product Model_001,Audio Products,Audio,Aura,SUPP-012,1800,2900,2022-02-10,Active
+PROD-002,LinkSys Networking Equipmen Model_002,Networking Equipment,Networking,LinkSys,SUPP-006,4500,6500,2022-05-23,Active
+PROD-003,VoltCharge Networking Equipmen Model_003,Networking Equipment,Networking,VoltCharge,SUPP-015,4500,6500,2022-07-09,Active
+PROD-004,NovaBook Audio Product Model_004,Audio Products,Audio,NovaBook,SUPP-013,1800,2900,2022-11-08,Active
+PROD-005,VoltCharge Smart Home Device Model_005,Smart Home Devices,Smart Home,VoltCharge,SUPP-010,2200,3200,2022-08-25,Active
+PROD-006,Vidyut Audio Product Model_006,Audio Products,Audio,Vidyut,SUPP-024,1800,2900,2022-12-17,Active
+PROD-007,NovaTab Networking Equipmen Model_007,Networking Equipment,Networking,NovaTab,SUPP-027,4500,6500,2022-04-28,Active
+PROD-008,LinkSys Networking Equipmen Model_008,Networking Equipment,Networking,LinkSys,SUPP-015,4500,6500,2022-05-18,Active
+PROD-009,Vidyut Smart Home Device Model_009,Smart Home Devices,Smart Home,Vidyut,SUPP-018,2200,3200,2022-12-02,Active
+PROD-010,NovaTab 10 Pro,Audio Products,Audio,VoltCharge,SUPP-019,1800,2900,2022-05-16,Active
+PROD-011,NOVATAB 10 PRO,Audio Products,Audio,Aura,SUPP-020,1800,2900,2023-01-18,Active
+PROD-012,Nova Tab 10 Pro,Smart Home Devices,Smart Home,SonicBoom,SUPP-025,2200,3200,2022-04-23,Active
+PROD-013,NovaBook Laptop Model_013,Laptops,Laptops,NovaBook,SUPP-030,35000,42000,2023-01-22,Discontinued
+PROD-014,VoltCharge Smartphone Model_014,Smartphones,Smartphones,VoltCharge,SUPP-007,12000,15000,2022-12-15,Active
+PROD-015,LinkSys Smartphone Model_015,Smartphones,Smartphones,LinkSys,SUPP-025,12000,15000,2022-11-02,Active
+PROD-016,NovaTab Smart Home Device Model_016,Smart Home Devices,Smart Home,NovaTab,SUPP-014,2200,3200,2022-12-15,Active
+PROD-017,Aura Audio Product Model_017,Audio Products,Audio,Aura,SUPP-020,1800,2900,2023-01-29,Active
+PROD-018,LinkSys Smartphone Model_018,Smartphones,Smartphones,LinkSys,SUPP-017,12000,15000,2022-03-22,Active
+PROD-019,Aura Audio Product Model_019,Audio Products,Audio,Aura,SUPP-024,1800,2900,2022-09-14,Active
+PROD-020,Aura Smart Home Device Model_020,Smart Home Devices,Smart Home,Aura,SUPP-005,2200,3200,2022-11-24,Active
+PROD-021,SonicBoom Laptop Model_021,Laptops,Laptops,SonicBoom,SUPP-007,35000,42000,2023-01-26,Active
+PROD-022,NovaTab Networking Equipmen Model_022,Networking Equipment,Networking,NovaTab,SUPP-020,4500,6500,2022-11-03,Active
+PROD-023,SonicBoom Smartphone Model_023,Smartphones,Smartphones,SonicBoom,SUPP-005,12000,15000,2022-06-07,Active
+PROD-024,NovaBook Laptop Model_024,Laptops,Laptops,NovaBook,SUPP-004,35000,42000,2023-01-10,Active
+PROD-025,VoltCharge Smartphone Model_025,Smartphones,Smartphones,VoltCharge,SUPP-007,12000,15000,2022-12-04,Active
+PROD-026,Aura Smart Home Device Model_026,Smart Home Devices,Smart Home,Aura,SUPP-008,2200,3200,2022-09-28,Active
+PROD-027,Vidyut Computer Accessorie Model_027,Computer Accessories,Accessories,Vidyut,SUPP-009,150,250,2023-01-01,Active
+PROD-028,SonicBoom Audio Product Model_028,Audio Products,Audio,SonicBoom,SUPP-022,1800,2900,2022-08-13,Active
+PROD-029,Vidyut Computer Accessorie Model_029,Computer Accessories,Accessories,Vidyut,SUPP-005,150,250,2022-04-26,Active
+PROD-030,Vidyut Smartphone Model_030,Smartphones,Smartphones,Vidyut,SUPP-010,12000,15000,2022-01-04,Active
+PROD-031,Vidyut Audio Product Model_031,Audio Products,Audio,Vidyut,SUPP-002,1800,2900,2022-02-04,Active
+PROD-032,NovaBook Networking Equipmen Model_032,Networking Equipment,Networking,NovaBook,SUPP-015,4500,6500,2022-09-21,Active
+PROD-033,Vidyut Audio Product Model_033,Audio Products,Audio,Vidyut,SUPP-019,1800,2900,2022-10-04,Active
+PROD-034,Vidyut Smart Home Device Model_034,Smart Home Devices,Smart Home,Vidyut,SUPP-030,2200,3200,2022-08-31,Active
+PROD-035,NovaBook Laptop Model_035,Laptops,Laptops,NovaBook,SUPP-005,35000,42000,2022-12-04,Active
+PROD-036,SpeedNet Computer Accessorie Model_036,Computer Accessories,Accessories,SpeedNet,SUPP-026,150,250,2023-01-09,Active
+PROD-037,NovaBook Audio Product Model_037,Audio Products,Audio,NovaBook,SUPP-022,1800,2900,2022-02-01,Active
+PROD-038,Vidyut Tablet Model_038,Tablets,Tablets,Vidyut,SUPP-005,15000,18000,2022-04-09,Active
+PROD-039,LinkSys Computer Accessorie Model_039,Computer Accessories,Accessories,LinkSys,SUPP-007,150,250,2022-04-04,Active
+PROD-040,SpeedNet Laptop Model_040,Laptops,Laptops,SpeedNet,SUPP-004,35000,42000,2022-10-09,Active
+PROD-041,NovaTab Audio Product Model_041,Audio Products,Audio,NovaTab,SUPP-020,1800,2900,2022-02-17,Active
+PROD-042,VoltCharge Networking Equipmen Model_042,Networking Equipment,Networking,VoltCharge,SUPP-012,4500,6500,2022-07-28,Active
+PROD-043,NovaTab Laptop Model_043,Laptops,Laptops,NovaTab,SUPP-025,35000,42000,2022-03-26,Active
+PROD-044,SpeedNet Computer Accessorie Model_044,Computer Accessories,Accessories,SpeedNet,SUPP-014,150,250,2022-05-27,Active
+PROD-045,SpeedNet Audio Product Model_045,Audio Products,Audio,SpeedNet,SUPP-027,1800,2900,2022-03-21,Active
+PROD-046,NovaTab Laptop Model_046,Laptops,Laptops,NovaTab,SUPP-003,35000,42000,2023-01-18,Active
+PROD-047,VoltCharge Smartphone Model_047,Smartphones,Smartphones,VoltCharge,SUPP-030,12000,15000,2022-01-30,Active
+PROD-048,NovaBook Smartphone Model_048,Smartphones,Smartphones,NovaBook,SUPP-008,12000,15000,2022-11-01,Active
+PROD-049,LinkSys Networking Equipmen Model_049,Networking Equipment,Networking,LinkSys,SUPP-012,4500,6500,2022-03-03,Active
+PROD-050,NovaTab 10 Pro,Smart Home Devices,Smart Home,NovaTab,SUPP-010,2200,3200,2022-11-14,Active
+PROD-051,SonicBoom Audio Product Model_051,Audio Products,Audio,SonicBoom,SUPP-021,1800,2900,2022-05-14,Active
+PROD-052,Vidyut Audio Product Model_052,Audio Products,Audio,Vidyut,SUPP-015,1800,2900,2022-05-16,Active
+PROD-053,Aura Audio Product Model_053,Audio Products,Audio,Aura,SUPP-022,1800,2900,2022-08-23,Active
+PROD-054,NovaTab Networking Equipmen Model_054,Networking Equipment,Networking,NovaTab,SUPP-006,4500,6500,2022-08-23,Active
+PROD-055,NovaBook Smart Home Device Model_055,Smart Home Devices,Smart Home,NovaBook,SUPP-005,2200,3200,2022-10-03,Active
+PROD-056,SonicBoom Tablet Model_056,Tablets,Tablets,SonicBoom,SUPP-007,15000,18000,2022-02-05,Active
+PROD-057,VoltCharge Tablet Model_057,Tablets,Tablets,VoltCharge,SUPP-017,15000,18000,2022-08-13,Active
+PROD-058,NovaTab Audio Product Model_058,Audio Products,Audio,NovaTab,SUPP-013,1800,2900,2022-12-08,Active
+PROD-059,VoltCharge Tablet Model_059,Tablets,Tablets,VoltCharge,SUPP-005,15000,18000,2022-05-16,Active
+PROD-060,Aura Smartphone Model_060,Smartphones,Smartphones,Aura,SUPP-007,12000,15000,2022-05-25,Active
+PROD-061,Vidyut Audio Product Model_061,Audio Products,Audio,Vidyut,SUPP-015,1800,2900,2022-12-18,Active
+PROD-062,Aura Tablet Model_062,Tablets,Tablets,Aura,SUPP-030,15000,18000,2022-01-27,Active
+PROD-063,NovaTab Computer Accessorie Model_063,Computer Accessories,Accessories,NovaTab,SUPP-014,150,250,2022-01-02,Active
+PROD-064,VoltCharge Laptop Model_064,Laptops,Laptops,VoltCharge,SUPP-014,35000,42000,2023-01-15,Active
+PROD-065,NovaTab Audio Product Model_065,Audio Products,Audio,NovaTab,SUPP-016,1800,2900,2022-02-27,Active
+PROD-066,NovaTab Audio Product Model_066,Audio Products,Audio,NovaTab,SUPP-011,1800,2900,2022-07-09,Active
+PROD-067,VoltCharge Laptop Model_067,Laptops,Laptops,VoltCharge,SUPP-026,35000,42000,2022-01-22,Active
+PROD-068,NovaTab Networking Equipmen Model_068,Networking Equipment,Networking,NovaTab,SUPP-028,4500,6500,2022-07-03,Active
+PROD-069,SonicBoom Laptop Model_069,Laptops,Laptops,SonicBoom,SUPP-005,35000,42000,2023-02-04,Active
+PROD-070,VoltCharge Networking Equipmen Model_070,Networking Equipment,Networking,VoltCharge,SUPP-016,4500,6500,2022-05-02,Active
+PROD-071,VoltCharge Networking Equipmen Model_071,Networking Equipment,Networking,VoltCharge,SUPP-027,4500,6500,2022-07-31,Discontinued
+PROD-072,LinkSys Audio Product Model_072,Audio Products,Audio,LinkSys,SUPP-015,1800,2900,2022-12-09,Active
+PROD-073,Aura Networking Equipmen Model_073,Networking Equipment,Networking,Aura,SUPP-012,4500,6500,2022-03-23,Active
+PROD-074,NovaTab Smartphone Model_074,Smartphones,Smartphones,NovaTab,SUPP-025,12000,15000,2022-08-29,Active
+PROD-075,SonicBoom Networking Equipmen Model_075,Networking Equipment,Networking,SonicBoom,SUPP-019,4500,6500,2022-06-06,Active
+PROD-076,Vidyut Networking Equipmen Model_076,Networking Equipment,Networking,Vidyut,SUPP-012,4500,6500,2022-01-13,Active
+PROD-077,Aura Computer Accessorie Model_077,Computer Accessories,Accessories,Aura,SUPP-018,150,250,2022-02-05,Active
+PROD-078,LinkSys Tablet Model_078,Tablets,Tablets,LinkSys,SUPP-023,15000,18000,2022-12-14,Active
+PROD-079,NovaTab Smart Home Device Model_079,Smart Home Devices,Smart Home,NovaTab,SUPP-018,2200,3200,2022-03-01,Active
+PROD-080,Aura Tablet Model_080,Tablets,Tablets,Aura,SUPP-008,15000,18000,2022-01-20,Active
+PROD-081,SonicBoom Computer Accessorie Model_081,Computer Accessories,Accessories,SonicBoom,SUPP-023,150,250,2022-08-12,Active
+PROD-082,LinkSys Smart Home Device Model_082,Smart Home Devices,Smart Home,LinkSys,SUPP-005,2200,3200,2022-10-23,Active
+PROD-083,NovaTab Smartphone Model_083,Smartphones,Smartphones,NovaTab,SUPP-026,12000,15000,2022-09-24,Active
+PROD-084,SonicBoom Smart Home Device Model_084,Smart Home Devices,Smart Home,SonicBoom,SUPP-009,2200,3200,2022-08-09,Active
+PROD-085,SonicBoom Audio Product Model_085,Audio Products,Audio,SonicBoom,SUPP-015,1800,2900,2022-12-06,Active
+PROD-086,Aura Audio Product Model_086,Audio Products,Audio,Aura,SUPP-013,1800,2900,2022-12-08,Active
+PROD-087,VoltCharge Computer Accessorie Model_087,Computer Accessories,Accessories,VoltCharge,SUPP-017,150,250,2022-04-09,Active
+PROD-088,Aura Computer Accessorie Model_088,Computer Accessories,Accessories,Aura,SUPP-008,150,250,2022-07-27,Active
+PROD-089,Aura Smartphone Model_089,Smartphones,Smartphones,Aura,SUPP-017,12000,15000,2022-04-18,Active
+PROD-090,SpeedNet Smart Home Device Model_090,Smart Home Devices,Smart Home,SpeedNet,SUPP-018,2200,3200,2022-08-15,Active
+PROD-091,VoltCharge Laptop Model_091,Laptops,Laptops,VoltCharge,SUPP-030,35000,42000,2022-12-04,Active
+PROD-092,NovaBook Smart Home Device Model_092,Smart Home Devices,Smart Home,NovaBook,SUPP-018,2200,3200,2023-01-20,Active
+PROD-093,Vidyut Tablet Model_093,Tablets,Tablets,Vidyut,SUPP-010,15000,18000,2022-03-17,Discontinued
+PROD-094,NovaBook Laptop Model_094,Laptops,Laptops,NovaBook,SUPP-030,35000,42000,2022-08-22,Active
+PROD-095,Vidyut Audio Product Model_095,Audio Products,Audio,Vidyut,SUPP-021,1800,2900,2023-01-03,Active
+PROD-096,Vidyut Computer Accessorie Model_096,Computer Accessories,Accessories,Vidyut,SUPP-025,150,250,2022-03-17,Active
+PROD-097,LinkSys Smartphone Model_097,Smartphones,Smartphones,LinkSys,SUPP-005,12000,15000,2022-04-23,Active
+PROD-098,SpeedNet Audio Product Model_098,Audio Products,Audio,SpeedNet,SUPP-020,1800,2900,2022-01-26,Active
+PROD-099,SpeedNet Networking Equipmen Model_099,Networking Equipment,Networking,SpeedNet,SUPP-006,4500,6500,2022-03-10,Active
+PROD-100,SonicBoom Audio Product Model_100,Audio Products,Audio,SonicBoom,SUPP-020,1800,2900,2023-01-22,Active
+PROD-101,SpeedNet Smart Home Device Model_101,Smart Home Devices,Smart Home,SpeedNet,SUPP-026,2200,3200,2022-03-23,Active
+PROD-102,Aura Computer Accessorie Model_102,Computer Accessories,Accessories,Aura,SUPP-029,150,250,2023-01-20,Active
+PROD-103,SpeedNet Audio Product Model_103,Audio Products,Audio,SpeedNet,SUPP-013,1800,2900,2022-11-17,Active
+PROD-104,Aura Computer Accessorie Model_104,Computer Accessories,Accessories,Aura,SUPP-004,150,250,2022-05-01,Active
+PROD-105,VoltCharge Tablet Model_105,Tablets,Tablets,VoltCharge,SUPP-004,15000,18000,2022-03-19,Active
+PROD-106,Vidyut Audio Product Model_106,Audio Products,Audio,Vidyut,SUPP-011,1800,2900,2022-02-02,Active
+PROD-107,LinkSys Tablet Model_107,Tablets,Tablets,LinkSys,SUPP-029,15000,18000,2022-02-01,Active
+PROD-108,NovaTab Computer Accessorie Model_108,Computer Accessories,Accessories,NovaTab,SUPP-025,150,250,2023-01-27,Active
+PROD-109,SonicBoom Computer Accessorie Model_109,Computer Accessories,Accessories,SonicBoom,SUPP-001,150,250,2022-06-02,Active
+PROD-110,LinkSys Networking Equipmen Model_110,Networking Equipment,Networking,LinkSys,SUPP-028,4500,6500,2022-10-03,Active
+PROD-111,SpeedNet Smart Home Device Model_111,Smart Home Devices,Smart Home,SpeedNet,SUPP-010,2200,3200,2022-04-23,Active
+PROD-112,LinkSys Computer Accessorie Model_112,Computer Accessories,Accessories,LinkSys,SUPP-001,150,250,2022-06-22,Active
+PROD-113,VoltCharge Networking Equipmen Model_113,Networking Equipment,Networking,VoltCharge,SUPP-016,4500,6500,2022-08-28,Active
+PROD-114,LinkSys Smart Home Device Model_114,Smart Home Devices,Smart Home,LinkSys,SUPP-001,2200,3200,2022-10-31,Active
+PROD-115,LinkSys Smartphone Model_115,Smartphones,Smartphones,LinkSys,SUPP-004,12000,15000,2022-03-11,Active
+PROD-116,Aura Laptop Model_116,Laptops,Laptops,Aura,SUPP-003,35000,42000,2022-07-14,Active
+PROD-117,SonicBoom Computer Accessorie Model_117,Computer Accessories,Accessories,SonicBoom,SUPP-018,150,250,2023-01-25,Active
+PROD-118,Aura Tablet Model_118,Tablets,Tablets,Aura,SUPP-026,15000,18000,2022-02-11,Active
+PROD-119,NovaTab Audio Product Model_119,Audio Products,Audio,NovaTab,SUPP-020,1800,2900,2022-06-29,Active
+PROD-120,NovaTab 10 Pro,Smartphones,Smartphones,NovaTab,SUPP-003,12000,15000,2022-05-07,Active
+PROD-121,Vidyut Smartphone Model_121,Smartphones,Smartphones,Vidyut,SUPP-007,12000,15000,2022-03-06,Active
+PROD-122,SpeedNet Smartphone Model_122,Smartphones,Smartphones,SpeedNet,SUPP-009,12000,15000,2022-12-25,Active
+PROD-123,NovaBook Tablet Model_123,Tablets,Tablets,NovaBook,SUPP-008,15000,18000,2023-02-03,Active
+PROD-124,NovaTab Tablet Model_124,Tablets,Tablets,NovaTab,SUPP-005,15000,18000,2022-06-09,Active
+PROD-125,Vidyut Computer Accessorie Model_125,Computer Accessories,Accessories,Vidyut,SUPP-025,150,250,2022-02-08,Active
+PROD-126,Vidyut Networking Equipmen Model_126,Networking Equipment,Networking,Vidyut,SUPP-022,4500,6500,2022-02-22,Active
+PROD-127,NovaTab Tablet Model_127,Tablets,Tablets,NovaTab,SUPP-005,15000,18000,2022-06-27,Active
+PROD-128,NovaBook Audio Product Model_128,Audio Products,Audio,NovaBook,SUPP-015,1800,2900,2022-09-17,Active
+PROD-129,SpeedNet Smartphone Model_129,Smartphones,Smartphones,SpeedNet,SUPP-026,12000,15000,2022-02-24,Active
+PROD-130,VoltCharge Tablet Model_130,Tablets,Tablets,VoltCharge,SUPP-029,15000,18000,2022-08-11,Active
+PROD-131,SpeedNet Smart Home Device Model_131,Smart Home Devices,Smart Home,SpeedNet,SUPP-014,2200,3200,2022-08-27,Active
+PROD-132,Aura Audio Product Model_132,Audio Products,Audio,Aura,SUPP-021,1800,2900,2022-06-15,Active
+PROD-133,Aura Networking Equipmen Model_133,Networking Equipment,Networking,Aura,SUPP-006,4500,6500,2022-08-19,Active
+PROD-134,SonicBoom Computer Accessorie Model_134,Computer Accessories,Accessories,SonicBoom,SUPP-025,150,250,2022-01-15,Active
+PROD-135,SpeedNet Tablet Model_135,Tablets,Tablets,SpeedNet,SUPP-008,15000,18000,2022-04-19,Active
+PROD-136,Aura Tablet Model_136,Tablets,Tablets,Aura,SUPP-018,15000,18000,2022-11-02,Active
+PROD-137,Vidyut Tablet Model_137,Tablets,Tablets,Vidyut,SUPP-001,15000,18000,2022-02-13,Active
+PROD-138,Vidyut Computer Accessorie Model_138,Computer Accessories,Accessories,Vidyut,SUPP-030,150,250,2022-12-20,Active
+PROD-139,SpeedNet Audio Product Model_139,Audio Products,Audio,SpeedNet,SUPP-019,1800,2900,2022-01-09,Active
+PROD-140,Vidyut Laptop Model_140,Laptops,Laptops,Vidyut,SUPP-025,35000,42000,2022-06-06,Active
+PROD-141,SonicBoom Tablet Model_141,Tablets,Tablets,SonicBoom,SUPP-030,15000,18000,2022-08-06,Active
+PROD-142,SonicBoom Smart Home Device Model_142,Smart Home Devices,Smart Home,SonicBoom,SUPP-018,2200,3200,2022-12-26,Active
+PROD-143,Vidyut Tablet Model_143,Tablets,Tablets,Vidyut,SUPP-014,15000,18000,2022-03-03,Active
+PROD-144,VoltCharge Tablet Model_144,Tablets,Tablets,VoltCharge,SUPP-005,15000,18000,2022-04-09,Active
+PROD-145,Aura Computer Accessorie Model_145,Computer Accessories,Accessories,Aura,SUPP-014,150,250,2022-02-21,Active
+PROD-146,SonicBoom Tablet Model_146,Tablets,Tablets,SonicBoom,SUPP-010,15000,18000,2022-04-02,Active
+PROD-147,VoltCharge Audio Product Model_147,Audio Products,Audio,VoltCharge,SUPP-020,1800,2900,2022-05-21,Discontinued
+PROD-148,VoltCharge Smartphone Model_148,Smartphones,Smartphones,VoltCharge,SUPP-017,12000,15000,2022-11-23,Active
+PROD-149,NovaTab Computer Accessorie Model_149,Computer Accessories,Accessories,NovaTab,SUPP-005,150,250,2022-10-21,Active
+PROD-150,SonicBoom Computer Accessorie Model_150,Computer Accessories,Accessories,SonicBoom,SUPP-029,150,250,2022-04-05,Active
+PROD-151,NovaBook Tablet Model_151,Tablets,Tablets,NovaBook,SUPP-030,15000,18000,2022-02-03,Active
+PROD-152,VoltCharge Smartphone Model_152,Smartphones,Smartphones,VoltCharge,SUPP-003,12000,15000,2022-03-18,Active
+PROD-153,Vidyut Tablet Model_153,Tablets,Tablets,Vidyut,SUPP-004,15000,18000,2022-03-02,Active
+PROD-154,LinkSys Computer Accessorie Model_154,Computer Accessories,Accessories,LinkSys,SUPP-010,150,250,2022-08-19,Active
+PROD-155,Aura Tablet Model_155,Tablets,Tablets,Aura,SUPP-026,15000,18000,2022-10-19,Active
+PROD-156,Vidyut Smart Home Device Model_156,Smart Home Devices,Smart Home,Vidyut,SUPP-005,2200,3200,2022-11-17,Active
+PROD-157,VoltCharge Audio Product Model_157,Audio Products,Audio,VoltCharge,SUPP-006,1800,2900,2022-05-03,Active
+PROD-158,NovaTab Smartphone Model_158,Smartphones,Smartphones,NovaTab,SUPP-008,12000,15000,2022-07-29,Active
+PROD-159,Aura Smart Home Device Model_159,Smart Home Devices,Smart Home,Aura,SUPP-030,2200,3200,2022-01-17,Active
+PROD-160,SpeedNet Audio Product Model_160,Audio Products,Audio,SpeedNet,SUPP-013,1800,2900,2022-02-06,Active
+PROD-161,LinkSys Tablet Model_161,Tablets,Tablets,LinkSys,SUPP-009,15000,18000,2022-02-28,Active
+PROD-162,Aura Audio Product Model_162,Audio Products,Audio,Aura,SUPP-011,1800,2900,2022-03-14,Active
+PROD-163,Aura Laptop Model_163,Laptops,Laptops,Aura,SUPP-017,35000,42000,2022-08-13,Active
+PROD-164,LinkSys Audio Product Model_164,Audio Products,Audio,LinkSys,SUPP-013,1800,2900,2022-05-20,Active
+PROD-165,NovaBook Computer Accessorie Model_165,Computer Accessories,Accessories,NovaBook,SUPP-029,150,250,2022-11-03,Discontinued
+PROD-166,Aura Computer Accessorie Model_166,Computer Accessories,Accessories,Aura,SUPP-018,150,250,2022-01-14,Active
+PROD-167,NovaTab Audio Product Model_167,Audio Products,Audio,NovaTab,SUPP-028,1800,2900,2023-01-27,Active
+PROD-168,VoltCharge Tablet Model_168,Tablets,Tablets,VoltCharge,SUPP-003,15000,18000,2022-08-29,Active
+PROD-169,VoltCharge Computer Accessorie Model_169,Computer Accessories,Accessories,VoltCharge,SUPP-014,150,250,2022-10-27,Active
+PROD-170,NovaBook Networking Equipmen Model_170,Networking Equipment,Networking,NovaBook,SUPP-019,4500,6500,2022-08-29,Active
+PROD-171,NovaBook Tablet Model_171,Tablets,Tablets,NovaBook,SUPP-018,15000,18000,2022-03-24,Active
+PROD-172,Aura Audio Product Model_172,Audio Products,Audio,Aura,SUPP-019,1800,2900,2022-12-06,Active
+PROD-173,NovaTab Networking Equipmen Model_173,Networking Equipment,Networking,NovaTab,SUPP-027,4500,6500,2022-08-21,Active
+PROD-174,NovaBook Tablet Model_174,Tablets,Tablets,NovaBook,SUPP-018,15000,18000,2023-01-31,Active
+PROD-175,SpeedNet Smart Home Device Model_175,Smart Home Devices,Smart Home,SpeedNet,SUPP-001,2200,3200,2022-07-31,Active
+PROD-176,SpeedNet Smart Home Device Model_176,Smart Home Devices,Smart Home,SpeedNet,SUPP-023,2200,3200,2022-11-17,Active
+PROD-177,Aura Smartphone Model_177,Smartphones,Smartphones,Aura,SUPP-009,12000,15000,2022-10-09,Active
+PROD-178,SpeedNet Tablet Model_178,Tablets,Tablets,SpeedNet,SUPP-029,15000,18000,2022-03-04,Discontinued
+PROD-179,Vidyut Audio Product Model_179,Audio Products,Audio,Vidyut,SUPP-021,1800,2900,2022-12-30,Active
+PROD-180,LinkSys Smart Home Device Model_180,Smart Home Devices,Smart Home,LinkSys,SUPP-001,2200,3200,2022-02-17,Active
+PROD-181,SpeedNet Networking Equipmen Model_181,Networking Equipment,Networking,SpeedNet,SUPP-006,4500,6500,2022-03-02,Active
+PROD-182,Aura Laptop Model_182,Laptops,Laptops,Aura,SUPP-030,35000,42000,2022-09-18,Active
+PROD-183,SpeedNet Computer Accessorie Model_183,Computer Accessories,Accessories,SpeedNet,SUPP-030,150,250,2022-05-05,Active
+PROD-184,Vidyut Laptop Model_184,Laptops,Laptops,Vidyut,SUPP-025,35000,42000,2022-11-03,Active
+PROD-185,Aura Laptop Model_185,Laptops,Laptops,Aura,SUPP-004,35000,42000,2023-01-31,Active
+PROD-186,Aura Computer Accessorie Model_186,Computer Accessories,Accessories,Aura,SUPP-018,150,250,2022-01-02,Active
+PROD-187,VoltCharge Tablet Model_187,Tablets,Tablets,VoltCharge,SUPP-030,15000,18000,2022-08-17,Active
+PROD-188,LinkSys Tablet Model_188,Tablets,Tablets,LinkSys,SUPP-018,15000,18000,2022-08-22,Active
+PROD-189,Vidyut Networking Equipmen Model_189,Networking Equipment,Networking,Vidyut,SUPP-012,4500,6500,2022-10-20,Active
+PROD-190,LinkSys Networking Equipmen Model_190,Networking Equipment,Networking,LinkSys,SUPP-027,4500,6500,2022-01-23,Active
+PROD-191,LinkSys Computer Accessorie Model_191,Computer Accessories,Accessories,LinkSys,SUPP-025,150,250,2022-12-06,Active
+PROD-192,SpeedNet Audio Product Model_192,Audio Products,Audio,SpeedNet,SUPP-011,1800,2900,2022-01-19,Active
+PROD-193,NovaBook Smart Home Device Model_193,Smart Home Devices,Smart Home,NovaBook,SUPP-018,2200,3200,2022-08-14,Active
+PROD-194,VoltCharge Computer Accessorie Model_194,Computer Accessories,Accessories,VoltCharge,SUPP-001,150,250,2022-07-29,Active
+PROD-195,SpeedNet Laptop Model_195,Laptops,Laptops,SpeedNet,SUPP-004,35000,42000,2023-02-05,Active
+PROD-196,NovaBook Tablet Model_196,Tablets,Tablets,NovaBook,SUPP-025,15000,18000,2022-06-18,Active
+PROD-197,LinkSys Networking Equipmen Model_197,Networking Equipment,Networking,LinkSys,SUPP-020,4500,6500,2022-06-12,Active
+PROD-198,NovaTab Networking Equipmen Model_198,Networking Equipment,Networking,NovaTab,SUPP-019,4500,6500,2022-11-13,Active
+PROD-199,Aura Audio Product Model_199,Audio Products,Audio,Aura,SUPP-022,1800,2900,2022-04-27,Active
+PROD-200,NovaBook Computer Accessorie Model_200,Computer Accessories,Accessories,NovaBook,SUPP-005,150,250,2022-08-16,Active
+PROD-201,NovaTab Tablet Model_201,Tablets,Tablets,NovaTab,SUPP-001,15000,18000,2022-06-16,Active
+PROD-202,SonicBoom Tablet Model_202,Tablets,Tablets,SonicBoom,SUPP-023,15000,18000,2022-08-09,Active
+PROD-203,VoltCharge Smart Home Device Model_203,Smart Home Devices,Smart Home,VoltCharge,SUPP-026,2200,3200,2022-03-29,Active
+PROD-204,Vidyut Smart Home Device Model_204,Smart Home Devices,Smart Home,Vidyut,SUPP-025,2200,3200,2022-09-12,Active
+PROD-205,SpeedNet Laptop Model_205,Laptops,Laptops,SpeedNet,SUPP-010,35000,42000,2022-11-23,Active
+PROD-206,SpeedNet Tablet Model_206,Tablets,Tablets,SpeedNet,SUPP-001,15000,18000,2022-05-28,Active
+PROD-207,SpeedNet Laptop Model_207,Laptops,Laptops,SpeedNet,SUPP-004,35000,42000,2022-06-26,Active
+PROD-208,Aura Tablet Model_208,Tablets,Tablets,Aura,SUPP-026,15000,18000,2022-08-22,Active
+PROD-209,SpeedNet Laptop Model_209,Laptops,Laptops,SpeedNet,SUPP-025,35000,42000,2022-02-24,Active
+PROD-210,Aura Smart Home Device Model_210,Smart Home Devices,Smart Home,Aura,SUPP-023,2200,3200,2022-12-25,Active
+PROD-211,LinkSys Networking Equipmen Model_211,Networking Equipment,Networking,LinkSys,SUPP-022,4500,6500,2022-05-21,Discontinued
+PROD-212,NovaTab Networking Equipmen Model_212,Networking Equipment,Networking,NovaTab,SUPP-022,4500,6500,2022-11-07,Active
+PROD-213,Vidyut Networking Equipmen Model_213,Networking Equipment,Networking,Vidyut,SUPP-013,4500,6500,2022-11-07,Active
+PROD-214,Aura Laptop Model_214,Laptops,Laptops,Aura,SUPP-009,35000,42000,2022-12-14,Active
+PROD-215,VoltCharge Networking Equipmen Model_215,Networking Equipment,Networking,VoltCharge,SUPP-022,4500,6500,2022-11-18,Active
+PROD-216,NovaTab Audio Product Model_216,Audio Products,Audio,NovaTab,SUPP-022,1800,2900,2022-06-08,Active
+PROD-217,VoltCharge Smartphone Model_217,Smartphones,Smartphones,VoltCharge,SUPP-023,12000,15000,2022-02-16,Active
+PROD-218,VoltCharge Tablet Model_218,Tablets,Tablets,VoltCharge,SUPP-026,15000,18000,2022-04-13,Active
+PROD-219,Aura Smart Home Device Model_219,Smart Home Devices,Smart Home,Aura,SUPP-023,2200,3200,2022-03-26,Active
+PROD-220,Aura Networking Equipmen Model_220,Networking Equipment,Networking,Aura,SUPP-019,4500,6500,2023-01-18,Active
+PROD-221,SpeedNet Networking Equipmen Model_221,Networking Equipment,Networking,SpeedNet,SUPP-006,4500,6500,2022-02-08,Active
+PROD-222,SonicBoom Laptop Model_222,Laptops,Laptops,SonicBoom,SUPP-025,35000,42000,2022-02-16,Active
+PROD-223,NovaBook Smartphone Model_223,Smartphones,Smartphones,NovaBook,SUPP-014,12000,15000,2022-08-21,Active
+PROD-224,Aura Audio Product Model_224,Audio Products,Audio,Aura,SUPP-022,1800,2900,2022-10-27,Active
+PROD-225,NovaBook Audio Product Model_225,Audio Products,Audio,NovaBook,SUPP-015,1800,2900,2022-12-12,Active
+PROD-226,Vidyut Smartphone Model_226,Smartphones,Smartphones,Vidyut,SUPP-018,12000,15000,2022-11-28,Active
+PROD-227,Aura Networking Equipmen Model_227,Networking Equipment,Networking,Aura,SUPP-019,4500,6500,2022-11-29,Active
+PROD-228,NovaTab Laptop Model_228,Laptops,Laptops,NovaTab,SUPP-003,35000,42000,2022-06-05,Active
+PROD-229,Vidyut Smartphone Model_229,Smartphones,Smartphones,Vidyut,SUPP-005,12000,15000,2022-10-03,Active
+PROD-230,LinkSys Computer Accessorie Model_230,Computer Accessories,Accessories,LinkSys,SUPP-023,150,250,2022-10-28,Active
+PROD-231,NovaBook Laptop Model_231,Laptops,Laptops,NovaBook,SUPP-026,35000,42000,2022-09-08,Active
+PROD-232,SonicBoom Tablet Model_232,Tablets,Tablets,SonicBoom,SUPP-003,15000,18000,2022-04-22,Active
+PROD-233,NovaBook Laptop Model_233,Laptops,Laptops,NovaBook,SUPP-023,35000,42000,2022-12-18,Active
+PROD-234,NovaTab Audio Product Model_234,Audio Products,Audio,NovaTab,SUPP-015,1800,2900,2022-07-23,Active
+PROD-235,NovaBook Smartphone Model_235,Smartphones,Smartphones,NovaBook,SUPP-029,12000,15000,2022-12-06,Active
+PROD-236,NovaTab Audio Product Model_236,Audio Products,Audio,NovaTab,SUPP-021,1800,2900,2022-01-26,Active
+PROD-237,Vidyut Laptop Model_237,Laptops,Laptops,Vidyut,SUPP-007,35000,42000,2022-02-05,Active
+PROD-238,Vidyut Smart Home Device Model_238,Smart Home Devices,Smart Home,Vidyut,SUPP-009,2200,3200,2022-04-30,Active
+PROD-239,Aura Laptop Model_239,Laptops,Laptops,Aura,SUPP-001,35000,42000,2022-03-16,Active
+PROD-240,VoltCharge Smart Home Device Model_240,Smart Home Devices,Smart Home,VoltCharge,SUPP-014,2200,3200,2022-02-26,Active
+PROD-241,NovaTab Smartphone Model_241,Smartphones,Smartphones,NovaTab,SUPP-007,12000,15000,2022-07-03,Active
+PROD-242,NovaTab Laptop Model_242,Laptops,Laptops,NovaTab,SUPP-018,35000,42000,2022-03-31,Active
+PROD-243,NovaBook Laptop Model_243,Laptops,Laptops,NovaBook,SUPP-026,35000,42000,2023-01-17,Active
+PROD-244,NovaBook Computer Accessorie Model_244,Computer Accessories,Accessories,NovaBook,SUPP-023,150,250,2022-08-20,Active
+PROD-245,Aura Smart Home Device Model_245,Smart Home Devices,Smart Home,Aura,SUPP-003,2200,3200,2022-08-23,Active
+PROD-246,SpeedNet Smartphone Model_246,Smartphones,Smartphones,SpeedNet,SUPP-003,12000,15000,2022-07-25,Active
+PROD-247,SpeedNet Smartphone Model_247,Smartphones,Smartphones,SpeedNet,SUPP-030,12000,15000,2022-02-07,Active
+PROD-248,NovaBook Tablet Model_248,Tablets,Tablets,NovaBook,SUPP-007,15000,18000,2022-03-06,Active
+PROD-249,SonicBoom Audio Product Model_249,Audio Products,Audio,SonicBoom,SUPP-021,1800,2900,2022-07-15,Active
+PROD-250,SpeedNet Smart Home Device Model_250,Smart Home Devices,Smart Home,SpeedNet,SUPP-017,2200,3200,2022-09-16,Active
+PROD-251,Vidyut Smartphone Model_251,Smartphones,Smartphones,Vidyut,SUPP-005,12000,15000,2022-08-09,Active
+PROD-252,SonicBoom Laptop Model_252,Laptops,Laptops,SonicBoom,SUPP-026,35000,42000,2022-08-21,Active
+PROD-253,SonicBoom Audio Product Model_253,Audio Products,Audio,SonicBoom,SUPP-006,1800,2900,2022-08-07,Active
+PROD-254,VoltCharge Tablet Model_254,Tablets,Tablets,VoltCharge,SUPP-023,15000,18000,2022-12-18,Active
+PROD-255,NovaBook Smartphone Model_255,Smartphones,Smartphones,NovaBook,SUPP-004,12000,15000,2022-02-17,Active
+PROD-256,SonicBoom Audio Product Model_256,Audio Products,Audio,SonicBoom,SUPP-024,1800,2900,2022-03-08,Active
+PROD-257,NovaBook Smart Home Device Model_257,Smart Home Devices,Smart Home,NovaBook,SUPP-018,2200,3200,2022-07-30,Active
+PROD-258,LinkSys Audio Product Model_258,Audio Products,Audio,LinkSys,SUPP-027,1800,2900,2023-01-05,Active
+PROD-259,SonicBoom Tablet Model_259,Tablets,Tablets,SonicBoom,SUPP-017,15000,18000,2022-02-23,Active
+PROD-260,SpeedNet Laptop Model_260,Laptops,Laptops,SpeedNet,SUPP-007,35000,42000,2022-04-25,Active
+PROD-261,NovaBook Tablet Model_261,Tablets,Tablets,NovaBook,SUPP-023,15000,18000,2023-01-26,Active
+PROD-262,NovaTab Laptop Model_262,Laptops,Laptops,NovaTab,SUPP-026,35000,42000,2022-11-08,Active
+PROD-263,Aura Networking Equipmen Model_263,Networking Equipment,Networking,Aura,SUPP-024,4500,6500,2022-01-15,Active
+PROD-264,Aura Audio Product Model_264,Audio Products,Audio,Aura,SUPP-027,1800,2900,2022-06-23,Active
+PROD-265,LinkSys Laptop Model_265,Laptops,Laptops,LinkSys,SUPP-007,35000,42000,2022-02-05,Active
+PROD-266,NovaBook Audio Product Model_266,Audio Products,Audio,NovaBook,SUPP-002,1800,2900,2023-01-18,Active
+PROD-267,SpeedNet Computer Accessorie Model_267,Computer Accessories,Accessories,SpeedNet,SUPP-026,150,250,2022-06-24,Active
+PROD-268,NovaBook Tablet Model_268,Tablets,Tablets,NovaBook,SUPP-018,15000,18000,2022-01-27,Active
+PROD-269,NovaTab Networking Equipmen Model_269,Networking Equipment,Networking,NovaTab,SUPP-021,4500,6500,2022-12-12,Active
+PROD-270,SpeedNet Computer Accessorie Model_270,Computer Accessories,Accessories,SpeedNet,SUPP-026,150,250,2022-11-07,Active
+PROD-271,NovaBook Tablet Model_271,Tablets,Tablets,NovaBook,SUPP-009,15000,18000,2022-06-26,Active
+PROD-272,Aura Tablet Model_272,Tablets,Tablets,Aura,SUPP-030,15000,18000,2022-01-24,Active
+PROD-273,NovaTab Smart Home Device Model_273,Smart Home Devices,Smart Home,NovaTab,SUPP-003,2200,3200,2022-04-15,Active
+PROD-274,Aura Laptop Model_274,Laptops,Laptops,Aura,SUPP-007,35000,42000,2022-05-29,Active
+PROD-275,LinkSys Smartphone Model_275,Smartphones,Smartphones,LinkSys,SUPP-030,12000,15000,2022-03-31,Active
+PROD-276,SonicBoom Smart Home Device Model_276,Smart Home Devices,Smart Home,SonicBoom,SUPP-010,2200,3200,2022-02-06,Active
+PROD-277,LinkSys Audio Product Model_277,Audio Products,Audio,LinkSys,SUPP-002,1800,2900,2022-01-10,Active
+PROD-278,LinkSys Smartphone Model_278,Smartphones,Smartphones,LinkSys,SUPP-018,12000,15000,2022-10-21,Active
+PROD-279,Aura Audio Product Model_279,Audio Products,Audio,Aura,SUPP-016,1800,2900,2022-02-28,Active
+PROD-280,SpeedNet Tablet Model_280,Tablets,Tablets,SpeedNet,SUPP-008,15000,18000,2022-12-20,Active
+PROD-281,NovaBook Smartphone Model_281,Smartphones,Smartphones,NovaBook,SUPP-026,12000,15000,2022-05-05,Active
+PROD-282,LinkSys Computer Accessorie Model_282,Computer Accessories,Accessories,LinkSys,SUPP-004,150,250,2022-06-08,Active
+PROD-283,VoltCharge Laptop Model_283,Laptops,Laptops,VoltCharge,SUPP-018,35000,42000,2022-02-09,Active
+PROD-284,SonicBoom Smartphone Model_284,Smartphones,Smartphones,SonicBoom,SUPP-009,12000,15000,2022-06-29,Active
+PROD-285,VoltCharge Networking Equipmen Model_285,Networking Equipment,Networking,VoltCharge,SUPP-022,4500,6500,2022-05-01,Active
+PROD-286,VoltCharge Tablet Model_286,Tablets,Tablets,VoltCharge,SUPP-009,15000,18000,2022-11-05,Active
+PROD-287,NovaBook Networking Equipmen Model_287,Networking Equipment,Networking,NovaBook,SUPP-022,4500,6500,2022-04-01,Active
+PROD-288,SpeedNet Audio Product Model_288,Audio Products,Audio,SpeedNet,SUPP-019,1800,2900,2023-01-22,Active
+PROD-289,SonicBoom Smart Home Device Model_289,Smart Home Devices,Smart Home,SonicBoom,SUPP-029,2200,3200,2022-11-18,Active
+PROD-290,SpeedNet Computer Accessorie Model_290,Computer Accessories,Accessories,SpeedNet,SUPP-004,150,250,2022-08-15,Active
+PROD-291,NovaTab Networking Equipmen Model_291,Networking Equipment,Networking,NovaTab,SUPP-013,4500,6500,2022-06-30,Active
+PROD-292,SpeedNet Tablet Model_292,Tablets,Tablets,SpeedNet,SUPP-029,15000,18000,2022-01-20,Active
+PROD-293,NovaBook Networking Equipmen Model_293,Networking Equipment,Networking,NovaBook,SUPP-013,4500,6500,2022-11-27,Active
+PROD-294,LinkSys Networking Equipmen Model_294,Networking Equipment,Networking,LinkSys,SUPP-006,4500,6500,2022-08-25,Active
+PROD-295,NovaTab Networking Equipmen Model_295,Networking Equipment,Networking,NovaTab,SUPP-024,4500,6500,2022-08-19,Active
+PROD-296,SonicBoom Smart Home Device Model_296,Smart Home Devices,Smart Home,SonicBoom,SUPP-009,2200,3200,2022-11-06,Active
+PROD-297,SpeedNet Laptop Model_297,Laptops,Laptops,SpeedNet,SUPP-003,35000,42000,2022-02-22,Active
+PROD-298,NovaBook Networking Equipmen Model_298,Networking Equipment,Networking,NovaBook,SUPP-015,4500,6500,2022-09-16,Active
+PROD-299,SpeedNet Smartphone Model_299,Smartphones,Smartphones,SpeedNet,SUPP-010,12000,15000,2022-08-13,Active
+PROD-300,SonicBoom Smart Home Device Model_300,Smart Home Devices,Smart Home,SonicBoom,SUPP-008,2200,3200,2022-07-10,Active
+PROD-301,SonicBoom Computer Accessorie Model_301,Computer Accessories,Accessories,SonicBoom,SUPP-026,150,250,2022-12-14,Active
+PROD-302,SonicBoom Networking Equipmen Model_302,Networking Equipment,Networking,SonicBoom,SUPP-022,4500,6500,2022-02-03,Active
+PROD-303,Aura Smart Home Device Model_303,Smart Home Devices,Smart Home,Aura,SUPP-025,2200,3200,2022-05-10,Active
+PROD-304,VoltCharge Audio Product Model_304,Audio Products,Audio,VoltCharge,SUPP-021,1800,2900,2022-06-20,Active
+PROD-305,SonicBoom Audio Product Model_305,Audio Products,Audio,SonicBoom,SUPP-011,1800,2900,2022-06-08,Active
+PROD-306,LinkSys Audio Product Model_306,Audio Products,Audio,LinkSys,SUPP-022,1800,2900,2022-03-08,Active
+PROD-307,LinkSys Smartphone Model_307,Smartphones,Smartphones,LinkSys,SUPP-017,12000,15000,2022-11-26,Active
+PROD-308,NovaBook Networking Equipmen Model_308,Networking Equipment,Networking,NovaBook,SUPP-011,4500,6500,2022-11-27,Active
+PROD-309,NovaTab Smart Home Device Model_309,Smart Home Devices,Smart Home,NovaTab,SUPP-023,2200,3200,2022-07-05,Active
+PROD-310,SpeedNet Laptop Model_310,Laptops,Laptops,SpeedNet,SUPP-018,35000,42000,2022-04-09,Active
+PROD-311,NovaBook Laptop Model_311,Laptops,Laptops,NovaBook,SUPP-007,35000,42000,2022-06-01,Active
+PROD-312,SonicBoom Smartphone Model_312,Smartphones,Smartphones,SonicBoom,SUPP-003,12000,15000,2023-01-28,Active
+PROD-313,VoltCharge Smart Home Device Model_313,Smart Home Devices,Smart Home,VoltCharge,SUPP-025,2200,3200,2022-03-25,Active
+PROD-314,VoltCharge Audio Product Model_314,Audio Products,Audio,VoltCharge,SUPP-027,1800,2900,2023-01-05,Active
+PROD-315,Vidyut Computer Accessorie Model_315,Computer Accessories,Accessories,Vidyut,SUPP-023,150,250,2022-08-16,Active
+PROD-316,SpeedNet Networking Equipmen Model_316,Networking Equipment,Networking,SpeedNet,SUPP-024,4500,6500,2022-04-30,Active
+PROD-317,Vidyut Tablet Model_317,Tablets,Tablets,Vidyut,SUPP-030,15000,18000,2022-07-08,Active
+PROD-318,SpeedNet Smart Home Device Model_318,Smart Home Devices,Smart Home,SpeedNet,SUPP-029,2200,3200,2023-01-29,Active
+PROD-319,VoltCharge Computer Accessorie Model_319,Computer Accessories,Accessories,VoltCharge,SUPP-026,150,250,2022-04-13,Active
+PROD-320,NovaTab Laptop Model_320,Laptops,Laptops,NovaTab,SUPP-014,35000,42000,2022-11-25,Active
+PROD-321,NovaBook Tablet Model_321,Tablets,Tablets,NovaBook,SUPP-005,15000,18000,2022-05-26,Active
+PROD-322,SpeedNet Laptop Model_322,Laptops,Laptops,SpeedNet,SUPP-014,35000,42000,2022-09-20,Active
+PROD-323,Vidyut Computer Accessorie Model_323,Computer Accessories,Accessories,Vidyut,SUPP-004,150,250,2022-08-19,Active
+PROD-324,NovaTab Smartphone Model_324,Smartphones,Smartphones,NovaTab,SUPP-026,12000,15000,2022-07-22,Active
+PROD-325,NovaBook Laptop Model_325,Laptops,Laptops,NovaBook,SUPP-025,35000,42000,2022-07-11,Active
+PROD-326,SonicBoom Tablet Model_326,Tablets,Tablets,SonicBoom,SUPP-005,15000,18000,2022-03-16,Active
+PROD-327,VoltCharge Tablet Model_327,Tablets,Tablets,VoltCharge,SUPP-030,15000,18000,2023-01-24,Active
+PROD-328,NovaBook Computer Accessorie Model_328,Computer Accessories,Accessories,NovaBook,SUPP-001,150,250,2022-01-10,Active
+PROD-329,LinkSys Networking Equipmen Model_329,Networking Equipment,Networking,LinkSys,SUPP-011,4500,6500,2022-02-26,Active
+PROD-330,NovaBook Laptop Model_330,Laptops,Laptops,NovaBook,SUPP-017,35000,42000,2022-01-25,Active
+PROD-331,SpeedNet Audio Product Model_331,Audio Products,Audio,SpeedNet,SUPP-027,1800,2900,2022-02-02,Active
+PROD-332,Vidyut Computer Accessorie Model_332,Computer Accessories,Accessories,Vidyut,SUPP-001,150,250,2023-01-03,Active
+PROD-333,SonicBoom Computer Accessorie Model_333,Computer Accessories,Accessories,SonicBoom,SUPP-001,150,250,2022-05-04,Active
+PROD-334,SonicBoom Laptop Model_334,Laptops,Laptops,SonicBoom,SUPP-004,35000,42000,2022-02-04,Active
+PROD-335,LinkSys Smart Home Device Model_335,Smart Home Devices,Smart Home,LinkSys,SUPP-001,2200,3200,2022-08-29,Discontinued
+PROD-336,Aura Computer Accessorie Model_336,Computer Accessories,Accessories,Aura,SUPP-023,150,250,2023-01-18,Discontinued
+PROD-337,SonicBoom Networking Equipmen Model_337,Networking Equipment,Networking,SonicBoom,SUPP-006,4500,6500,2022-05-04,Active
+PROD-338,SonicBoom Audio Product Model_338,Audio Products,Audio,SonicBoom,SUPP-006,1800,2900,2022-03-10,Discontinued
+PROD-339,VoltCharge Smart Home Device Model_339,Smart Home Devices,Smart Home,VoltCharge,SUPP-018,2200,3200,2023-02-03,Active
+PROD-340,VoltCharge Audio Product Model_340,Audio Products,Audio,VoltCharge,SUPP-019,1800,2900,2022-03-11,Active
+PROD-341,NovaTab Networking Equipmen Model_341,Networking Equipment,Networking,NovaTab,SUPP-019,4500,6500,2022-05-31,Active
+PROD-342,NovaTab Networking Equipmen Model_342,Networking Equipment,Networking,NovaTab,SUPP-012,4500,6500,2022-06-11,Active
+PROD-343,SpeedNet Smart Home Device Model_343,Smart Home Devices,Smart Home,SpeedNet,SUPP-025,2200,3200,2022-05-10,Discontinued
+PROD-344,Aura Audio Product Model_344,Audio Products,Audio,Aura,SUPP-012,1800,2900,2022-07-02,Active
+PROD-345,Aura Smartphone Model_345,Smartphones,Smartphones,Aura,SUPP-018,12000,15000,2022-03-05,Active
+PROD-346,SpeedNet Computer Accessorie Model_346,Computer Accessories,Accessories,SpeedNet,SUPP-025,150,250,2022-07-17,Active
+PROD-347,SpeedNet Laptop Model_347,Laptops,Laptops,SpeedNet,SUPP-030,35000,42000,2022-07-08,Active
+PROD-348,NovaBook Smart Home Device Model_348,Smart Home Devices,Smart Home,NovaBook,SUPP-014,2200,3200,2023-01-08,Active
+PROD-349,Aura Computer Accessorie Model_349,Computer Accessories,Accessories,Aura,SUPP-008,150,250,2022-06-14,Active
+PROD-350,Aura Tablet Model_350,Tablets,Tablets,Aura,SUPP-017,15000,18000,2022-08-17,Active
+PROD-351,SpeedNet Computer Accessorie Model_351,Computer Accessories,Accessories,SpeedNet,SUPP-008,150,250,2022-06-29,Active
+PROD-352,SonicBoom Audio Product Model_352,Audio Products,Audio,SonicBoom,SUPP-028,1800,2900,2022-11-11,Active
+PROD-353,NovaBook Tablet Model_353,Tablets,Tablets,NovaBook,SUPP-003,15000,18000,2022-12-10,Active
+PROD-354,NovaTab Tablet Model_354,Tablets,Tablets,NovaTab,SUPP-008,15000,18000,2022-03-15,Active
+PROD-355,SpeedNet Audio Product Model_355,Audio Products,Audio,SpeedNet,SUPP-027,1800,2900,2022-01-18,Active
+PROD-356,SonicBoom Laptop Model_356,Laptops,Laptops,SonicBoom,SUPP-023,35000,42000,2022-07-16,Active
+PROD-357,SpeedNet Smartphone Model_357,Smartphones,Smartphones,SpeedNet,SUPP-007,12000,15000,2022-07-09,Active
+PROD-358,VoltCharge Networking Equipmen Model_358,Networking Equipment,Networking,VoltCharge,SUPP-006,4500,6500,2022-09-29,Active
+PROD-359,Vidyut Tablet Model_359,Tablets,Tablets,Vidyut,SUPP-014,15000,18000,2022-02-28,Discontinued
+PROD-360,LinkSys Laptop Model_360,Laptops,Laptops,LinkSys,SUPP-030,35000,42000,2022-10-15,Active
+PROD-361,SpeedNet Networking Equipmen Model_361,Networking Equipment,Networking,SpeedNet,SUPP-013,4500,6500,2022-04-20,Active
+PROD-362,Vidyut Tablet Model_362,Tablets,Tablets,Vidyut,SUPP-030,15000,18000,2022-03-04,Active
+PROD-363,VoltCharge Smartphone Model_363,Smartphones,Smartphones,VoltCharge,SUPP-029,12000,15000,2023-01-01,Active
+PROD-364,SonicBoom Smartphone Model_364,Smartphones,Smartphones,SonicBoom,SUPP-018,12000,15000,2022-12-30,Active
+PROD-365,Aura Smart Home Device Model_365,Smart Home Devices,Smart Home,Aura,SUPP-017,2200,3200,2022-03-22,Active
+PROD-366,VoltCharge Audio Product Model_366,Audio Products,Audio,VoltCharge,SUPP-022,1800,2900,2022-07-05,Active
+PROD-367,VoltCharge Smartphone Model_367,Smartphones,Smartphones,VoltCharge,SUPP-009,12000,15000,2022-05-02,Active
+PROD-368,SonicBoom Smartphone Model_368,Smartphones,Smartphones,SonicBoom,SUPP-023,12000,15000,2022-08-28,Active
+PROD-369,NovaBook Smart Home Device Model_369,Smart Home Devices,Smart Home,NovaBook,SUPP-007,2200,3200,2022-02-03,Active
+PROD-370,SpeedNet Audio Product Model_370,Audio Products,Audio,SpeedNet,SUPP-024,1800,2900,2022-09-27,Active
+PROD-371,VoltCharge Computer Accessorie Model_371,Computer Accessories,Accessories,VoltCharge,SUPP-004,150,250,2022-06-12,Active
+PROD-372,SonicBoom Computer Accessorie Model_372,Computer Accessories,Accessories,SonicBoom,SUPP-029,150,250,2022-03-07,Active
+PROD-373,VoltCharge Networking Equipmen Model_373,Networking Equipment,Networking,VoltCharge,SUPP-020,4500,6500,2023-01-29,Active
+PROD-374,NovaBook Computer Accessorie Model_374,Computer Accessories,Accessories,NovaBook,SUPP-003,150,250,2022-09-23,Active
+PROD-375,SonicBoom Laptop Model_375,Laptops,Laptops,SonicBoom,SUPP-008,35000,42000,2022-12-30,Active
+PROD-376,NovaBook Smart Home Device Model_376,Smart Home Devices,Smart Home,NovaBook,SUPP-017,2200,3200,2022-05-09,Active
+PROD-377,VoltCharge Smart Home Device Model_377,Smart Home Devices,Smart Home,VoltCharge,SUPP-014,2200,3200,2022-11-17,Active
+PROD-378,VoltCharge Smart Home Device Model_378,Smart Home Devices,Smart Home,VoltCharge,SUPP-004,2200,3200,2022-10-31,Active
+PROD-379,SonicBoom Laptop Model_379,Laptops,Laptops,SonicBoom,SUPP-008,35000,42000,2022-10-16,Discontinued
+PROD-380,NovaBook Networking Equipmen Model_380,Networking Equipment,Networking,NovaBook,SUPP-002,4500,6500,2022-01-24,Active
+PROD-381,Aura Networking Equipmen Model_381,Networking Equipment,Networking,Aura,SUPP-021,4500,6500,2022-11-30,Active
+PROD-382,NovaTab Smart Home Device Model_382,Smart Home Devices,Smart Home,NovaTab,SUPP-026,2200,3200,2022-09-12,Active
+PROD-383,Aura Smart Home Device Model_383,Smart Home Devices,Smart Home,Aura,SUPP-017,2200,3200,2022-09-05,Active
+PROD-384,LinkSys Networking Equipmen Model_384,Networking Equipment,Networking,LinkSys,SUPP-022,4500,6500,2022-06-02,Active
+PROD-385,VoltCharge Audio Product Model_385,Audio Products,Audio,VoltCharge,SUPP-002,1800,2900,2022-08-14,Active
+PROD-386,SonicBoom Computer Accessorie Model_386,Computer Accessories,Accessories,SonicBoom,SUPP-009,150,250,2022-11-07,Active
+PROD-387,SonicBoom Networking Equipmen Model_387,Networking Equipment,Networking,SonicBoom,SUPP-024,4500,6500,2023-01-11,Active
+PROD-388,VoltCharge Tablet Model_388,Tablets,Tablets,VoltCharge,SUPP-025,15000,18000,2023-01-25,Active
+PROD-389,SonicBoom Smart Home Device Model_389,Smart Home Devices,Smart Home,SonicBoom,SUPP-005,2200,3200,2022-05-04,Active
+PROD-390,Vidyut Tablet Model_390,Tablets,Tablets,Vidyut,SUPP-029,15000,18000,2022-03-14,Active
+PROD-391,LinkSys Tablet Model_391,Tablets,Tablets,LinkSys,SUPP-025,15000,18000,2022-05-08,Active
+PROD-392,SonicBoom Laptop Model_392,Laptops,Laptops,SonicBoom,SUPP-018,35000,42000,2022-04-08,Active
+PROD-393,SpeedNet Computer Accessorie Model_393,Computer Accessories,Accessories,SpeedNet,SUPP-029,150,250,2022-06-07,Active
+PROD-394,SpeedNet Smartphone Model_394,Smartphones,Smartphones,SpeedNet,SUPP-025,12000,15000,2022-05-04,Active
+PROD-395,NovaTab Tablet Model_395,Tablets,Tablets,NovaTab,SUPP-003,15000,18000,2022-05-25,Active
+PROD-396,SpeedNet Networking Equipmen Model_396,Networking Equipment,Networking,SpeedNet,SUPP-022,4500,6500,2022-05-27,Active
+PROD-397,LinkSys Networking Equipmen Model_397,Networking Equipment,Networking,LinkSys,SUPP-006,4500,6500,2022-03-10,Active
+PROD-398,LinkSys Audio Product Model_398,Audio Products,Audio,LinkSys,SUPP-015,1800,2900,2022-07-07,Discontinued
+PROD-399,SonicBoom Smartphone Model_399,Smartphones,Smartphones,SonicBoom,SUPP-009,12000,15000,2022-10-11,Active
+PROD-400,Aura Computer Accessorie Model_400,Computer Accessories,Accessories,Aura,SUPP-029,150,250,2022-11-16,Active
+PROD-401,NovaBook Smartphone Model_401,Smartphones,Smartphones,NovaBook,SUPP-007,12000,15000,2022-07-21,Active
+PROD-402,VoltCharge Tablet Model_402,Tablets,Tablets,VoltCharge,SUPP-023,15000,18000,2022-04-12,Active
+PROD-403,NovaTab Computer Accessorie Model_403,Computer Accessories,Accessories,NovaTab,SUPP-003,150,250,2022-01-20,Active
+PROD-404,SpeedNet Tablet Model_404,Tablets,Tablets,SpeedNet,SUPP-030,15000,18000,2022-03-18,Active
+PROD-405,SonicBoom Smart Home Device Model_405,Smart Home Devices,Smart Home,SonicBoom,SUPP-007,2200,3200,2022-11-10,Active
+PROD-406,SonicBoom Computer Accessorie Model_406,Computer Accessories,Accessories,SonicBoom,SUPP-017,150,250,2022-09-17,Active
+PROD-407,Aura Smart Home Device Model_407,Smart Home Devices,Smart Home,Aura,SUPP-030,2200,3200,2022-09-01,Active
+PROD-408,NovaBook Tablet Model_408,Tablets,Tablets,NovaBook,SUPP-018,15000,18000,2022-08-02,Active
+PROD-409,NovaTab Networking Equipmen Model_409,Networking Equipment,Networking,NovaTab,SUPP-024,4500,6500,2022-11-02,Active
+PROD-410,Vidyut Audio Product Model_410,Audio Products,Audio,Vidyut,SUPP-027,1800,2900,2023-01-05,Active
+PROD-411,LinkSys Computer Accessorie Model_411,Computer Accessories,Accessories,LinkSys,SUPP-008,150,250,2022-03-17,Active
+PROD-412,NovaBook Laptop Model_412,Laptops,Laptops,NovaBook,SUPP-003,35000,42000,2022-04-08,Discontinued
+PROD-413,VoltCharge Tablet Model_413,Tablets,Tablets,VoltCharge,SUPP-026,15000,18000,2022-07-31,Active
+PROD-414,NovaTab Computer Accessorie Model_414,Computer Accessories,Accessories,NovaTab,SUPP-030,150,250,2022-12-28,Active
+PROD-415,SpeedNet Laptop Model_415,Laptops,Laptops,SpeedNet,SUPP-018,35000,42000,2022-09-27,Active
+PROD-416,SonicBoom Laptop Model_416,Laptops,Laptops,SonicBoom,SUPP-029,35000,42000,2022-10-07,Active
+PROD-417,Aura Networking Equipmen Model_417,Networking Equipment,Networking,Aura,SUPP-028,4500,6500,2022-11-09,Active
+PROD-418,Aura Laptop Model_418,Laptops,Laptops,Aura,SUPP-014,35000,42000,2022-04-26,Active
+PROD-419,Vidyut Tablet Model_419,Tablets,Tablets,Vidyut,SUPP-017,15000,18000,2022-12-20,Active
+PROD-420,SonicBoom Tablet Model_420,Tablets,Tablets,SonicBoom,SUPP-030,15000,18000,2022-10-14,Active
+PROD-421,Aura Networking Equipmen Model_421,Networking Equipment,Networking,Aura,SUPP-024,4500,6500,2022-05-28,Active
+PROD-422,LinkSys Audio Product Model_422,Audio Products,Audio,LinkSys,SUPP-020,1800,2900,2022-07-22,Active
+PROD-423,VoltCharge Networking Equipmen Model_423,Networking Equipment,Networking,VoltCharge,SUPP-027,4500,6500,2022-05-29,Discontinued
+PROD-424,SonicBoom Audio Product Model_424,Audio Products,Audio,SonicBoom,SUPP-006,1800,2900,2022-08-15,Active
+PROD-425,Vidyut Audio Product Model_425,Audio Products,Audio,Vidyut,SUPP-019,1800,2900,2022-04-14,Active
+PROD-426,VoltCharge Tablet Model_426,Tablets,Tablets,VoltCharge,SUPP-014,15000,18000,2022-02-25,Active
+PROD-427,Vidyut Smart Home Device Model_427,Smart Home Devices,Smart Home,Vidyut,SUPP-010,2200,3200,2022-01-26,Active
+PROD-428,Vidyut Smart Home Device Model_428,Smart Home Devices,Smart Home,Vidyut,SUPP-010,2200,3200,2022-01-27,Active
+PROD-429,NovaBook Tablet Model_429,Tablets,Tablets,NovaBook,SUPP-030,15000,18000,2022-12-15,Active
+PROD-430,LinkSys Smartphone Model_430,Smartphones,Smartphones,LinkSys,SUPP-008,12000,15000,2022-12-01,Active
+PROD-431,Vidyut Computer Accessorie Model_431,Computer Accessories,Accessories,Vidyut,SUPP-030,150,250,2023-01-23,Active
+PROD-432,NovaTab Tablet Model_432,Tablets,Tablets,NovaTab,SUPP-017,15000,18000,2023-01-29,Active
+PROD-433,NovaTab Smart Home Device Model_433,Smart Home Devices,Smart Home,NovaTab,SUPP-010,2200,3200,2022-03-31,Active
+PROD-434,NovaTab Networking Equipmen Model_434,Networking Equipment,Networking,NovaTab,SUPP-011,4500,6500,2022-07-23,Active
+PROD-435,NovaTab Laptop Model_435,Laptops,Laptops,NovaTab,SUPP-017,35000,42000,2022-01-05,Active
+PROD-436,SonicBoom Smart Home Device Model_436,Smart Home Devices,Smart Home,SonicBoom,SUPP-005,2200,3200,2022-05-26,Active
+PROD-437,SpeedNet Audio Product Model_437,Audio Products,Audio,SpeedNet,SUPP-020,1800,2900,2022-03-10,Active
+PROD-438,Vidyut Computer Accessorie Model_438,Computer Accessories,Accessories,Vidyut,SUPP-014,150,250,2022-02-27,Active
+PROD-439,Aura Audio Product Model_439,Audio Products,Audio,Aura,SUPP-019,1800,2900,2023-01-03,Active
+PROD-440,Aura Audio Product Model_440,Audio Products,Audio,Aura,SUPP-015,1800,2900,2022-10-18,Active
+PROD-441,LinkSys Laptop Model_441,Laptops,Laptops,LinkSys,SUPP-008,35000,42000,2022-08-07,Active
+PROD-442,NovaBook Smartphone Model_442,Smartphones,Smartphones,NovaBook,SUPP-025,12000,15000,2022-04-05,Active
+PROD-443,Vidyut Computer Accessorie Model_443,Computer Accessories,Accessories,Vidyut,SUPP-018,150,250,2022-01-04,Active
+PROD-444,Aura Laptop Model_444,Laptops,Laptops,Aura,SUPP-029,35000,42000,2022-06-18,Active
+PROD-445,NovaTab Audio Product Model_445,Audio Products,Audio,NovaTab,SUPP-021,1800,2900,2022-05-14,Active
+PROD-446,NovaTab Audio Product Model_446,Audio Products,Audio,NovaTab,SUPP-012,1800,2900,2022-12-08,Active
+PROD-447,LinkSys Tablet Model_447,Tablets,Tablets,LinkSys,SUPP-008,15000,18000,2022-12-18,Active
+PROD-448,Aura Audio Product Model_448,Audio Products,Audio,Aura,SUPP-027,1800,2900,2022-12-20,Active
+PROD-449,Vidyut Tablet Model_449,Tablets,Tablets,Vidyut,SUPP-023,15000,18000,2022-04-23,Active
+PROD-450,SpeedNet Computer Accessorie Model_450,Computer Accessories,Accessories,SpeedNet,SUPP-007,150,250,2023-01-18,Active
+PROD-451,SpeedNet Tablet Model_451,Tablets,Tablets,SpeedNet,SUPP-026,15000,18000,2023-01-23,Active
+PROD-452,Vidyut Audio Product Model_452,Audio Products,Audio,Vidyut,SUPP-028,1800,2900,2023-01-26,Active
+PROD-453,NovaBook Networking Equipmen Model_453,Networking Equipment,Networking,NovaBook,SUPP-021,4500,6500,2022-09-27,Active
+PROD-454,NovaBook Audio Product Model_454,Audio Products,Audio,NovaBook,SUPP-015,1800,2900,2022-10-16,Active
+PROD-455,Vidyut Networking Equipmen Model_455,Networking Equipment,Networking,Vidyut,SUPP-020,4500,6500,2022-10-21,Active
+PROD-456,SpeedNet Laptop Model_456,Laptops,Laptops,SpeedNet,SUPP-018,35000,42000,2022-03-01,Active
+PROD-457,SpeedNet Audio Product Model_457,Audio Products,Audio,SpeedNet,SUPP-021,1800,2900,2022-02-16,Active
+PROD-458,SpeedNet Computer Accessorie Model_458,Computer Accessories,Accessories,SpeedNet,SUPP-003,150,250,2022-03-09,Active
+PROD-459,SpeedNet Computer Accessorie Model_459,Computer Accessories,Accessories,SpeedNet,SUPP-003,150,250,2022-12-11,Active
+PROD-460,LinkSys Audio Product Model_460,Audio Products,Audio,LinkSys,SUPP-002,1800,2900,2022-05-11,Active
+PROD-461,NovaBook Audio Product Model_461,Audio Products,Audio,NovaBook,SUPP-012,1800,2900,2022-01-24,Active
+PROD-462,NovaTab Audio Product Model_462,Audio Products,Audio,NovaTab,SUPP-006,1800,2900,2022-02-05,Active
+PROD-463,Aura Computer Accessorie Model_463,Computer Accessories,Accessories,Aura,SUPP-003,150,250,2022-07-29,Active
+PROD-464,SonicBoom Laptop Model_464,Laptops,Laptops,SonicBoom,SUPP-026,35000,42000,2022-07-15,Active
+PROD-465,NovaBook Computer Accessorie Model_465,Computer Accessories,Accessories,NovaBook,SUPP-025,150,250,2022-12-16,Active
+PROD-466,VoltCharge Networking Equipmen Model_466,Networking Equipment,Networking,VoltCharge,SUPP-020,4500,6500,2022-12-01,Active
+PROD-467,LinkSys Smartphone Model_467,Smartphones,Smartphones,LinkSys,SUPP-008,12000,15000,2022-09-28,Active
+PROD-468,NovaTab Laptop Model_468,Laptops,Laptops,NovaTab,SUPP-001,35000,42000,2022-06-02,Active
+PROD-469,LinkSys Audio Product Model_469,Audio Products,Audio,LinkSys,SUPP-020,1800,2900,2022-09-30,Active
+PROD-470,SpeedNet Laptop Model_470,Laptops,Laptops,SpeedNet,SUPP-010,35000,42000,2022-06-27,Active
+PROD-471,NovaTab Laptop Model_471,Laptops,Laptops,NovaTab,SUPP-005,35000,42000,2022-12-05,Active
+PROD-472,Vidyut Networking Equipmen Model_472,Networking Equipment,Networking,Vidyut,SUPP-002,4500,6500,2022-04-16,Active
+PROD-473,SpeedNet Smart Home Device Model_473,Smart Home Devices,Smart Home,SpeedNet,SUPP-003,2200,3200,2022-11-03,Active
+PROD-474,Vidyut Networking Equipmen Model_474,Networking Equipment,Networking,Vidyut,SUPP-002,4500,6500,2023-01-15,Discontinued
+PROD-475,Vidyut Computer Accessorie Model_475,Computer Accessories,Accessories,Vidyut,SUPP-010,150,250,2023-01-22,Active
+PROD-476,Aura Smartphone Model_476,Smartphones,Smartphones,Aura,SUPP-007,12000,15000,2022-04-30,Active
+PROD-477,SonicBoom Audio Product Model_477,Audio Products,Audio,SonicBoom,SUPP-021,1800,2900,2022-10-23,Active
+PROD-478,SonicBoom Audio Product Model_478,Audio Products,Audio,SonicBoom,SUPP-028,1800,2900,2022-05-02,Active
+PROD-479,LinkSys Laptop Model_479,Laptops,Laptops,LinkSys,SUPP-010,35000,42000,2022-06-03,Active
+PROD-480,LinkSys Smart Home Device Model_480,Smart Home Devices,Smart Home,LinkSys,SUPP-008,2200,3200,2022-10-12,Active
+PROD-481,SonicBoom Tablet Model_481,Tablets,Tablets,SonicBoom,SUPP-025,15000,18000,2022-12-23,Active
+PROD-482,LinkSys Laptop Model_482,Laptops,Laptops,LinkSys,SUPP-017,35000,42000,2022-04-05,Active
+PROD-483,Vidyut Computer Accessorie Model_483,Computer Accessories,Accessories,Vidyut,SUPP-010,150,250,2022-06-03,Active
+PROD-484,NovaTab Laptop Model_484,Laptops,Laptops,NovaTab,SUPP-029,35000,42000,2022-10-15,Active
+PROD-485,LinkSys Computer Accessorie Model_485,Computer Accessories,Accessories,LinkSys,SUPP-007,150,250,2022-05-05,Active
+PROD-486,SpeedNet Tablet Model_486,Tablets,Tablets,SpeedNet,SUPP-004,15000,18000,2022-07-09,Active
+PROD-487,Vidyut Audio Product Model_487,Audio Products,Audio,Vidyut,SUPP-028,1800,2900,2022-01-27,Active
+PROD-488,NovaTab Audio Product Model_488,Audio Products,Audio,NovaTab,SUPP-021,1800,2900,2022-02-07,Active
+PROD-489,Vidyut Networking Equipmen Model_489,Networking Equipment,Networking,Vidyut,SUPP-021,4500,6500,2022-09-03,Active
+PROD-490,NovaTab Tablet Model_490,Tablets,Tablets,NovaTab,SUPP-017,15000,18000,2022-04-19,Active
+PROD-491,SpeedNet Audio Product Model_491,Audio Products,Audio,SpeedNet,SUPP-006,1800,2900,2022-05-05,Active
+PROD-492,LinkSys Audio Product Model_492,Audio Products,Audio,LinkSys,SUPP-012,1800,2900,2022-05-03,Active
+PROD-493,LinkSys Networking Equipmen Model_493,Networking Equipment,Networking,LinkSys,SUPP-013,4500,6500,2022-08-27,Active
+PROD-494,Aura Tablet Model_494,Tablets,Tablets,Aura,SUPP-017,15000,18000,2022-07-04,Active
+PROD-495,NovaBook Computer Accessorie Model_495,Computer Accessories,Accessories,NovaBook,SUPP-029,150,250,2023-01-05,Active
+PROD-496,Vidyut Networking Equipmen Model_496,Networking Equipment,Networking,Vidyut,SUPP-015,4500,6500,2022-07-09,Active
+PROD-497,VoltCharge Smartphone Model_497,Smartphones,Smartphones,VoltCharge,SUPP-010,12000,15000,2022-01-09,Active
+PROD-498,Aura Smart Home Device Model_498,Smart Home Devices,Smart Home,Aura,SUPP-026,2200,3200,2022-03-20,Active
+PROD-499,Vidyut Laptop Model_499,Laptops,Laptops,Vidyut,SUPP-025,35000,42000,2022-09-13,Active
+PROD-500,Aura Audio Product Model_500,Audio Products,Audio,Aura,SUPP-015,1800,2900,2023-01-26,Active
